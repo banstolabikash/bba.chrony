@@ -1,5 +1,5 @@
 
-FROM alpine:3.25
+FROM alpine:3.25.1
 
 RUN apk add --no-cache chrony \
     && mkdir -p /var/lib/chrony /var/log/chrony
